@@ -6,7 +6,7 @@ Pokémon White 2 Upgrade is a project that aims to bring new features to Pokémo
 - Ability Expansion (abilities from newer generations)
 - Modern Battle Mechanics
 
-See Setup for more instructions.
+See [Setup](https://github.com/ds-pokemon-hacking/White2Upgrade/wiki/Setup) for more instructions.
 
 ## Discord
 The Discord for this project can be found [here](https://discord.gg/cpKaXEURkQ).
