@@ -29,7 +29,7 @@ sudo apt install build-essential libpng-dev
 2) Next, install the cross compilation tools (in this case, arm-none-eabi 13.2).
 ```
 sudo mkdir -p /opt/gcc-arm-none-eabi-13_2
-curl https://developer.arm.com/-/media/Files/downloads/gnu/13.2.rel1/binrel/arm-gnu-toolchain-13.2.rel1-x86_64-arm-none-eabi.tar.xz?rev=e434b9ea4afc4ed7998329566b764309&hash=688C370BF08399033CA9DE3C1CC8CF8E31D8C441 | sudo tar xvz - -C /opt/gcc-arm-none-eabi-13_2
+curl https://armkeil.blob.core.windows.net/developer/Files/downloads/gnu/13.2.rel1/binrel/arm-gnu-toolchain-13.2.rel1-x86_64-arm-none-eabi.tar.xz -output | sudo tar xf - -C /opt/gcc-arm-none-eabi-13_2
 export PATH="$PATH:/opt/gcc-arm-none-eabi-13_2/bin"
 ```
 
