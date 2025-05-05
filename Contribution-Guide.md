@@ -7,7 +7,7 @@ If you would like to contribute to this project, see below for instructions.
 - Before your changes are merged, the changes you make must be thoroughly tested to prevent regressions wherever possible, and verified against a clean build. In other words, your changes should not break the game, and should be consistent from a completely fresh build (as if one was to clone the repo for the first time and build it, or run `make clean` then build the project).
 
 ## Getting Started
-The repository can be found [here](https://github.com/ds-pokemon-hacking/White2Upgrade). Setup instructions can be found [here](https://github.com/ds-pokemon-hacking/White2Upgrade/blob/main/README.md)
+The repository can be found [here](https://github.com/ds-pokemon-hacking/White2Upgrade). Setup instructions can be found [here](https://github.com/ds-pokemon-hacking/White2Upgrade/wiki/Setup)
 
 ## Directory Structure (subject to change)
 - `data`: Data that should end up in the game's ROMFS.
