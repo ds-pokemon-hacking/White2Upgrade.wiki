@@ -23,7 +23,7 @@ In order to build `White2Upgrade`, one must install a few dependencies. **Most o
 sudo apt update
 
 # Install base-devel metapackage, libpng
-sudo apt base-devel libpng-dev 
+sudo apt install build-essential libpng-dev 
 ```
 
 2) Next, install the cross compilation tools (in this case, arm-none-eabi 13.2).
