@@ -30,8 +30,8 @@ sudo apt install build-essential libpng-dev
 ```
 sudo mkdir -p /opt/gcc-arm-none-eabi-13_2
 curl -L https://armkeil.blob.core.windows.net/developer/Files/downloads/gnu/13.2.rel1/binrel/arm-gnu-toolchain-13.2.rel1-x86_64-arm-none-eabi.tar.xz -o arm-gcc.tar.xz
-sudo tar xf arm-gcc.tar.xz -C /opt/gcc-arm-none-eabi-13_2
-export PATH="$PATH:/opt/gcc-arm-none-eabi-13_2/bin"
+sudo tar xf arm-gcc.tar.xz -C /opt/
+export PATH="$PATH:/opt/arm-gnu-toolchain-13.2.Rel1-x86_64-arm-none-eabi/bin"
 rm -rf arm-gcc.tar.xz
 ```
 
