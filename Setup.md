@@ -29,8 +29,10 @@ sudo apt install build-essential libpng-dev
 2) Next, install the cross compilation tools (in this case, arm-none-eabi 13.2).
 ```
 sudo mkdir -p /opt/gcc-arm-none-eabi-13_2
-curl https://armkeil.blob.core.windows.net/developer/Files/downloads/gnu/13.2.rel1/binrel/arm-gnu-toolchain-13.2.rel1-x86_64-arm-none-eabi.tar.xz -output | sudo tar xf - -C /opt/gcc-arm-none-eabi-13_2
+curl -L https://armkeil.blob.core.windows.net/developer/Files/downloads/gnu/13.2.rel1/binrel/arm-gnu-toolchain-13.2.rel1-x86_64-arm-none-eabi.tar.xz -o arm-gcc.tar.xz
+sudo tar xf arm-gcc.tar.xz -C /opt/gcc-arm-none-eabi-13_2
 export PATH="$PATH:/opt/gcc-arm-none-eabi-13_2/bin"
+rm -rf arm-gcc.tar.xz
 ```
 
 3) Now, build and install `ndstool`.
