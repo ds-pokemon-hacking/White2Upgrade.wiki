@@ -64,7 +64,7 @@ That being said, relative to the $x$'th Pokémon's starting entry (aka $20 \time
 - File 19: The NCLR that contains the Shiny color palette.
 
 ### Creating 
-- To create the sprite sheet, you can utilize a sprite editor such as LibreSprite, asesprite, or similar.
+- To create the sprite sheet, you can utilize a sprite editor such as LibreSprite, aseprite, or similar.
 - To convert the sprites into the game format, you can utilize [NitroPaint](https://github.com/Garhoogin/NitroPaint) and [d5 utils](https://gist.github.com/Gonhex/6c288ce3ca6610c0c2721b11b14a8ad7) to generate the corresponding Nitro formats. 
 Note: For files that need to be LZ11 compressed, you must do so using a tool such as [DSDecmp](https://gbatemp.net/download/dsdecmp.37134/).  
 
