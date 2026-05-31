@@ -23,7 +23,7 @@ In order to build `White2Upgrade`, one must install a few dependencies. **Most o
 sudo apt update
 
 # Install base-devel metapackage, libpng
-sudo apt install build-essential libpng-dev 
+sudo apt install build-essential libpng-dev autoconf automake libtool
 ```
 
 2) Next, install the cross compilation tools (in this case, arm-none-eabi 13.2).
@@ -43,7 +43,7 @@ source ~/.bashrc
 4) Now, build and install `ndstool`.
 ```
 # Clone ndstool and cd into directory
-git clone git@github.com:devkitPro/ndstool.git
+git clone https://github.com/devkitPro/ndstool.git
 cd ndstool
 
 # Run autogen and configure to generate a Makefile
@@ -52,7 +52,7 @@ cd ndstool
 
 # Build the tool and install it to /usr/local/bin 
 make -j$(nproc)
-make install
+sudo make install
 ``` 
 
 ### Installing White2Upgrade 
@@ -60,7 +60,7 @@ make install
 **Before starting, make sure you are in a directory where you would like to store this project (i.e `Documents` or similar).**
 1) Clone this repository, and change directory into it. 
 ```
-git clone --recursive git@github.com:ds-pokemon-hacking/White2Upgrade.git
+git clone --recursive https://github.com/ds-pokemon-hacking/White2Upgrade.git
 cd White2Upgrade
 ```
 **Do not omit the recursive flag, or you will not have all of the necessary submodules associated with this repository.**
